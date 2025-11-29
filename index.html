@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Kategori Jaket Pak Budi</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Kategori Jaket Pak Budi</h2>
+      <form action="proses.php" method="POST" class="card">
+        <label>Masukkan Harga Jaket (Rp 250.000 - Rp 2.500.000):</label><br />
+        <input type="number" name="harga" min="250000" max="2500000" required />
+        <br /><br />
+        <button type="submit">Cek Kategori</button>
+      </form>
+    </div>
+  </body>
+</html>
